@@ -12,7 +12,7 @@ Practice `kubectl` and `oc` commands directly in your browser --- no
 server, installation, or cluster required. Simply open
 [`k8s-oc-playground.html`](k8s-oc-playground.html).
 
-**GitHub:** https://github.com/masyade/k8s-playground
+**GitHub:** [masyade/k8s-playground](https://github.com/masyade/k8s-playground)
 
 ### 目的 (Purpose)
 
@@ -124,11 +124,11 @@ dialog, and fault drills are translated.
 ### ライセンス (License)
 
 Apache License 2.0（Copyright 2026 Masaki Hatada (GitHub:
-[masyade](https://github.com/masyade)）。詳細は `LICENSE`
+[masyade](https://github.com/masyade)）。詳細は [LICENSE](LICENSE)
 を参照してください。
 
 Apache License 2.0 (Copyright 2026 Masaki Hatada, GitHub:
-[masyade](https://github.com/masyade)). See `LICENSE` for details.
+[masyade](https://github.com/masyade)). See [LICENSE](LICENSE) for details.
 
 ### 免責事項 (Disclaimer)
 
