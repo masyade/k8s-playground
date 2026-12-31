@@ -1,2 +1,7 @@
 plugins:
   - jekyll-sitemap
+defaults:
+  - scope:
+      path: "googlead870bc74d836bee.html"
+    values:
+      sitemap: false
